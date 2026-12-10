@@ -1,0 +1,11 @@
+{
+  "schema": "synth.project/v2",
+  "name": "nothofagus-moorei",
+  "domain": "biosphere",
+  "work_packet": "TW-26",
+  "entity_iri": "https://ecopunk.org/entity/taxa/nothofagus-moorei",
+  "entry_source": "source/nothofagus-moorei.vibe",
+  "actuation_source": "source/actuation.vibe",
+  "manifest": "manifest.q42.yaml",
+  "license": "CC-BY-NC-ND-4.0"
+}
